@@ -1,0 +1,434 @@
+[
+  {
+    "uf_code": "11",
+    "uf_sigla": "RO",
+    "region": "Norte",
+    "sex": "Feminino",
+    "average_height": 165.55,
+    "sample_size": 1231
+  },
+  {
+    "uf_code": "11",
+    "uf_sigla": "RO",
+    "region": "Norte",
+    "sex": "Masculino",
+    "average_height": 165.78,
+    "sample_size": 639
+  },
+  {
+    "uf_code": "12",
+    "uf_sigla": "AC",
+    "region": "Norte",
+    "sex": "Masculino",
+    "average_height": 165.44,
+    "sample_size": 593
+  },
+  {
+    "uf_code": "12",
+    "uf_sigla": "AC",
+    "region": "Norte",
+    "sex": "Feminino",
+    "average_height": 164.81,
+    "sample_size": 1283
+  },
+  {
+    "uf_code": "13",
+    "uf_sigla": "AM",
+    "region": "Norte",
+    "sex": "Masculino",
+    "average_height": 164.03,
+    "sample_size": 795
+  },
+  {
+    "uf_code": "13",
+    "uf_sigla": "AM",
+    "region": "Norte",
+    "sex": "Feminino",
+    "average_height": 162.83,
+    "sample_size": 2073
+  },
+  {
+    "uf_code": "14",
+    "uf_sigla": "RR",
+    "region": "Norte",
+    "sex": "Masculino",
+    "average_height": 165.04,
+    "sample_size": 467
+  },
+  {
+    "uf_code": "14",
+    "uf_sigla": "RR",
+    "region": "Norte",
+    "sex": "Feminino",
+    "average_height": 162.92,
+    "sample_size": 1306
+  },
+  {
+    "uf_code": "15",
+    "uf_sigla": "PA",
+    "region": "Norte",
+    "sex": "Feminino",
+    "average_height": 162.74,
+    "sample_size": 2278
+  },
+  {
+    "uf_code": "15",
+    "uf_sigla": "PA",
+    "region": "Norte",
+    "sex": "Masculino",
+    "average_height": 164.19,
+    "sample_size": 656
+  },
+  {
+    "uf_code": "16",
+    "uf_sigla": "AP",
+    "region": "Norte",
+    "sex": "Feminino",
+    "average_height": 162.9,
+    "sample_size": 857
+  },
+  {
+    "uf_code": "16",
+    "uf_sigla": "AP",
+    "region": "Norte",
+    "sex": "Masculino",
+    "average_height": 164.77,
+    "sample_size": 460
+  },
+  {
+    "uf_code": "17",
+    "uf_sigla": "TO",
+    "region": "Norte",
+    "sex": "Feminino",
+    "average_height": 164.36,
+    "sample_size": 1049
+  },
+  {
+    "uf_code": "17",
+    "uf_sigla": "TO",
+    "region": "Norte",
+    "sex": "Masculino",
+    "average_height": 165.38,
+    "sample_size": 486
+  },
+  {
+    "uf_code": "21",
+    "uf_sigla": "MA",
+    "region": "Nordeste",
+    "sex": "Masculino",
+    "average_height": 163.41,
+    "sample_size": 608
+  },
+  {
+    "uf_code": "21",
+    "uf_sigla": "MA",
+    "region": "Nordeste",
+    "sex": "Feminino",
+    "average_height": 161.96,
+    "sample_size": 2966
+  },
+  {
+    "uf_code": "22",
+    "uf_sigla": "PI",
+    "region": "Nordeste",
+    "sex": "Feminino",
+    "average_height": 162.45,
+    "sample_size": 1552
+  },
+  {
+    "uf_code": "22",
+    "uf_sigla": "PI",
+    "region": "Nordeste",
+    "sex": "Masculino",
+    "average_height": 163.56,
+    "sample_size": 646
+  },
+  {
+    "uf_code": "23",
+    "uf_sigla": "CE",
+    "region": "Nordeste",
+    "sex": "Masculino",
+    "average_height": 163.59,
+    "sample_size": 1060
+  },
+  {
+    "uf_code": "23",
+    "uf_sigla": "CE",
+    "region": "Nordeste",
+    "sex": "Feminino",
+    "average_height": 162.0,
+    "sample_size": 1984
+  },
+  {
+    "uf_code": "24",
+    "uf_sigla": "RN",
+    "region": "Nordeste",
+    "sex": "Feminino",
+    "average_height": 163.53,
+    "sample_size": 1376
+  },
+  {
+    "uf_code": "24",
+    "uf_sigla": "RN",
+    "region": "Nordeste",
+    "sex": "Masculino",
+    "average_height": 164.03,
+    "sample_size": 976
+  },
+  {
+    "uf_code": "25",
+    "uf_sigla": "PB",
+    "region": "Nordeste",
+    "sex": "Masculino",
+    "average_height": 164.99,
+    "sample_size": 1025
+  },
+  {
+    "uf_code": "25",
+    "uf_sigla": "PB",
+    "region": "Nordeste",
+    "sex": "Feminino",
+    "average_height": 163.65,
+    "sample_size": 1492
+  },
+  {
+    "uf_code": "26",
+    "uf_sigla": "PE",
+    "region": "Nordeste",
+    "sex": "Masculino",
+    "average_height": 166.11,
+    "sample_size": 1611
+  },
+  {
+    "uf_code": "26",
+    "uf_sigla": "PE",
+    "region": "Nordeste",
+    "sex": "Feminino",
+    "average_height": 164.68,
+    "sample_size": 1553
+  },
+  {
+    "uf_code": "27",
+    "uf_sigla": "AL",
+    "region": "Nordeste",
+    "sex": "Masculino",
+    "average_height": 165.84,
+    "sample_size": 881
+  },
+  {
+    "uf_code": "27",
+    "uf_sigla": "AL",
+    "region": "Nordeste",
+    "sex": "Feminino",
+    "average_height": 163.94,
+    "sample_size": 1176
+  },
+  {
+    "uf_code": "28",
+    "uf_sigla": "SE",
+    "region": "Nordeste",
+    "sex": "Feminino",
+    "average_height": 165.41,
+    "sample_size": 1155
+  },
+  {
+    "uf_code": "28",
+    "uf_sigla": "SE",
+    "region": "Nordeste",
+    "sex": "Masculino",
+    "average_height": 165.51,
+    "sample_size": 757
+  },
+  {
+    "uf_code": "29",
+    "uf_sigla": "BA",
+    "region": "Nordeste",
+    "sex": "Masculino",
+    "average_height": 166.54,
+    "sample_size": 1274
+  },
+  {
+    "uf_code": "29",
+    "uf_sigla": "BA",
+    "region": "Nordeste",
+    "sex": "Feminino",
+    "average_height": 166.09,
+    "sample_size": 1525
+  },
+  {
+    "uf_code": "31",
+    "uf_sigla": "MG",
+    "region": "Sudeste",
+    "sex": "Masculino",
+    "average_height": 167.13,
+    "sample_size": 2580
+  },
+  {
+    "uf_code": "31",
+    "uf_sigla": "MG",
+    "region": "Sudeste",
+    "sex": "Feminino",
+    "average_height": 166.11,
+    "sample_size": 2001
+  },
+  {
+    "uf_code": "32",
+    "uf_sigla": "ES",
+    "region": "Sudeste",
+    "sex": "Masculino",
+    "average_height": 167.69,
+    "sample_size": 2002
+  },
+  {
+    "uf_code": "32",
+    "uf_sigla": "ES",
+    "region": "Sudeste",
+    "sex": "Feminino",
+    "average_height": 166.28,
+    "sample_size": 1154
+  },
+  {
+    "uf_code": "33",
+    "uf_sigla": "RJ",
+    "region": "Sudeste",
+    "sex": "Masculino",
+    "average_height": 166.87,
+    "sample_size": 2596
+  },
+  {
+    "uf_code": "33",
+    "uf_sigla": "RJ",
+    "region": "Sudeste",
+    "sex": "Feminino",
+    "average_height": 166.19,
+    "sample_size": 1808
+  },
+  {
+    "uf_code": "35",
+    "uf_sigla": "SP",
+    "region": "Sudeste",
+    "sex": "Feminino",
+    "average_height": 165.81,
+    "sample_size": 1310
+  },
+  {
+    "uf_code": "35",
+    "uf_sigla": "SP",
+    "region": "Sudeste",
+    "sex": "Masculino",
+    "average_height": 166.78,
+    "sample_size": 4421
+  },
+  {
+    "uf_code": "41",
+    "uf_sigla": "PR",
+    "region": "Sul",
+    "sex": "Masculino",
+    "average_height": 167.17,
+    "sample_size": 2636
+  },
+  {
+    "uf_code": "41",
+    "uf_sigla": "PR",
+    "region": "Sul",
+    "sex": "Feminino",
+    "average_height": 166.09,
+    "sample_size": 1002
+  },
+  {
+    "uf_code": "42",
+    "uf_sigla": "SC",
+    "region": "Sul",
+    "sex": "Masculino",
+    "average_height": 167.84,
+    "sample_size": 2838
+  },
+  {
+    "uf_code": "42",
+    "uf_sigla": "SC",
+    "region": "Sul",
+    "sex": "Feminino",
+    "average_height": 167.17,
+    "sample_size": 605
+  },
+  {
+    "uf_code": "43",
+    "uf_sigla": "RS",
+    "region": "Sul",
+    "sex": "Masculino",
+    "average_height": 167.76,
+    "sample_size": 2647
+  },
+  {
+    "uf_code": "43",
+    "uf_sigla": "RS",
+    "region": "Sul",
+    "sex": "Feminino",
+    "average_height": 167.1,
+    "sample_size": 828
+  },
+  {
+    "uf_code": "50",
+    "uf_sigla": "MS",
+    "region": "Centro-Oeste",
+    "sex": "Masculino",
+    "average_height": 167.37,
+    "sample_size": 1441
+  },
+  {
+    "uf_code": "50",
+    "uf_sigla": "MS",
+    "region": "Centro-Oeste",
+    "sex": "Feminino",
+    "average_height": 165.43,
+    "sample_size": 1141
+  },
+  {
+    "uf_code": "51",
+    "uf_sigla": "MT",
+    "region": "Centro-Oeste",
+    "sex": "Masculino",
+    "average_height": 166.5,
+    "sample_size": 956
+  },
+  {
+    "uf_code": "51",
+    "uf_sigla": "MT",
+    "region": "Centro-Oeste",
+    "sex": "Feminino",
+    "average_height": 165.8,
+    "sample_size": 1259
+  },
+  {
+    "uf_code": "52",
+    "uf_sigla": "GO",
+    "region": "Centro-Oeste",
+    "sex": "Masculino",
+    "average_height": 166.18,
+    "sample_size": 1391
+  },
+  {
+    "uf_code": "52",
+    "uf_sigla": "GO",
+    "region": "Centro-Oeste",
+    "sex": "Feminino",
+    "average_height": 166.01,
+    "sample_size": 1005
+  },
+  {
+    "uf_code": "53",
+    "uf_sigla": "DF",
+    "region": "Centro-Oeste",
+    "sex": "Masculino",
+    "average_height": 166.94,
+    "sample_size": 1641
+  },
+  {
+    "uf_code": "53",
+    "uf_sigla": "DF",
+    "region": "Centro-Oeste",
+    "sex": "Feminino",
+    "average_height": 166.35,
+    "sample_size": 585
+  }
+]
